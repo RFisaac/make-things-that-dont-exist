@@ -1,0 +1,4 @@
+# Keep the lecture video out of git history; attach it to a GitHub Release instead
+*.mov
+lecture*.mp4
+.DS_Store

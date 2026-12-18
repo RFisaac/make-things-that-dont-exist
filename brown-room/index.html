@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brown Room — aphantasia shader prototype</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0a0510; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  #hint {
+    position: fixed; left: 16px; bottom: 12px;
+    font: 12px/1.5 system-ui, sans-serif; color: rgba(245,237,226,.45);
+    user-select: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hint">The Brown Room · click for fullscreen · F to toggle</div>
+<script>
+// "The Brown Room" — what trying to imagine something looks like with aphantasia.
+// Domain-warped fractal value noise, warm brown palette, slow drift, soft vignette.
+// Tunables are marked below. Fragment shader does everything; no dependencies.
+
+const canvas = document.getElementById('c');
+const gl = canvas.getContext('webgl');
+
+const FRAG = `
+precision highp float;
+uniform vec2 u_res;
+uniform float u_time;
+
+// --- tunables ---
+const float SPEED   = 0.05;   // how fast the space drifts
+const float SCALE   = 2.6;    // blob size (bigger = larger blobs)
+const float WARP    = 0.85;   // domain warp strength (0 = soft blobs, 1+ = swirly)
+const float VIG     = 0.55;   // vignette strength
+// ----------------
+
+float hash(vec3 p) {
+  p = fract(p * 0.3183099 + vec3(0.1, 0.2, 0.3));
+  p *= 17.0;
+  return fract(p.x * p.y * p.z * (p.x + p.y + p.z));
+}
+
+float vnoise(vec3 p) {
+  vec3 i = floor(p);
+  vec3 f = fract(p);
+  f = f * f * (3.0 - 2.0 * f);
+  return mix(
+    mix(mix(hash(i + vec3(0,0,0)), hash(i + vec3(1,0,0)), f.x),
+        mix(hash(i + vec3(0,1,0)), hash(i + vec3(1,1,0)), f.x), f.y),
+    mix(mix(hash(i + vec3(0,0,1)), hash(i + vec3(1,0,1)), f.x),
+        mix(hash(i + vec3(0,1,1)), hash(i + vec3(1,1,1)), f.x), f.y),
+    f.z);
+}
+
+float fbm(vec3 p) {
+  float v = 0.0, a = 0.55;
+  for (int i = 0; i < 3; i++) {
+    v += a * vnoise(p);
+    p *= 2.1;
+    a *= 0.6;
+  }
+  return v;
+}
+
+vec3 palette(float t) {
+  // near-black violet -> dark purple -> dark plum -> muted mauve-brown -> dim caramel
+  vec3 c0 = vec3(0.03, 0.015, 0.034);
+  vec3 c1 = vec3(0.075, 0.038, 0.068);
+  vec3 c2 = vec3(0.165, 0.09, 0.098);
+  vec3 c3 = vec3(0.285, 0.18, 0.143);
+  vec3 c4 = vec3(0.39, 0.27, 0.195);
+  vec3 col = mix(c0, c1, smoothstep(0.00, 0.35, t));
+  col = mix(col, c2, smoothstep(0.35, 0.65, t));
+  col = mix(col, c3, smoothstep(0.65, 0.85, t));
+  col = mix(col, c4, smoothstep(0.85, 1.00, t));
+  return col;
+}
+
+void main() {
+  vec2 uv = gl_FragCoord.xy / u_res;
+  vec2 p = (uv - 0.5) * vec2(u_res.x / u_res.y, 1.0) * SCALE;
+  float t = u_time * SPEED;
+
+  float w1 = fbm(vec3(p, t));
+  float w2 = fbm(vec3(p * 1.7 + 13.7, t * 1.35));
+  float v = fbm(vec3(p + WARP * vec2(w1, w2), t * 0.8));
+  v = v * 0.62 + w1 * 0.28 + w2 * 0.18;
+
+  // contrast remap: fbm output clusters around ~0.5, spread it across the palette
+  v = clamp((v - 0.36) * 1.75, 0.0, 1.0);
+
+  // bring all levels down + hard-clip the brightest points
+  v = min(v * 0.88, 0.72);
+
+  // vignette
+  vec2 d = (uv - 0.5) / 0.62;
+  float vig = clamp(1.15 - VIG * dot(d, d), 0.55, 1.0);
+  v = clamp(v * vig, 0.0, 1.0);
+
+  gl_FragColor = vec4(palette(v), 1.0);
+}
+`;
+
+const VERT = `attribute vec2 a; void main(){ gl_Position = vec4(a, 0., 1.); }`;
+
+function compile(type, src) {
+  const s = gl.createShader(type);
+  gl.shaderSource(s, src);
+  gl.compileShader(s);
+  if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw gl.getShaderInfoLog(s);
+  return s;
+}
+
+const prog = gl.createProgram();
+gl.attachShader(prog, compile(gl.VERTEX_SHADER, VERT));
+gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, FRAG));
+gl.linkProgram(prog);
+gl.useProgram(prog);
+
+const buf = gl.createBuffer();
+gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 3,-1, -1,3]), gl.STATIC_DRAW);
+const loc = gl.getAttribLocation(prog, 'a');
+gl.enableVertexAttribArray(loc);
+gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+
+const uRes = gl.getUniformLocation(prog, 'u_res');
+const uTime = gl.getUniformLocation(prog, 'u_time');
+
+function resize() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = innerWidth * dpr;
+  canvas.height = innerHeight * dpr;
+  gl.viewport(0, 0, canvas.width, canvas.height);
+}
+addEventListener('resize', resize);
+resize();
+
+const t0 = performance.now();
+(function frame() {
+  gl.uniform2f(uRes, canvas.width, canvas.height);
+  gl.uniform1f(uTime, (performance.now() - t0) / 1000);
+  gl.drawArrays(gl.TRIANGLES, 0, 3);
+  requestAnimationFrame(frame);
+})();
+
+// fullscreen: click or F
+function toggleFS() {
+  if (document.fullscreenElement) document.exitFullscreen();
+  else document.documentElement.requestFullscreen();
+}
+addEventListener('click', toggleFS);
+addEventListener('keydown', e => { if (e.key === 'f' || e.key === 'F') toggleFS(); });
+</script>
+</body>
+</html>
