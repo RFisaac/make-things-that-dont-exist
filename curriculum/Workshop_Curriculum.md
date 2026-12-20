@@ -32,7 +32,7 @@ By the end, participants will be able to:
 | Time | Segment | Mode |
 |------|---------|------|
 | 0:00–0:04 | Idea Purgatory (cold open) | Silent writing |
-| 0:04–0:12 | The Brown Room (aphantasia hook) | Talk + projected shader |
+| 0:04–0:12 | Aphantasia hook | Talk + projected shader |
 | 0:12–0:25 | The Method | Talk + chair demo |
 | 0:25–0:40 | Warm-up: The Chair Game | Exercise + small groups |
 | 0:40–0:50 | Frame & Inventory: Revisit Your Ghost | Individual worksheet (Sheet 1) |
@@ -56,7 +56,7 @@ Written at the top of Sheet 1 (the "ghost strip"). No one explains why they're w
 
 **Why it works:** the project is chosen *before* the method exists for them, so the method can't influence the choice — it's authentic idea-purgatory material, not a workshop-friendly pick. It also creates the bookend: the first thing you do is name the ghost; the last thing you do (100 Keys close) is write its first physical step.
 
-### 0:04–0:12 — The Brown Room (hook)
+### 0:04–0:12 — Aphantasia (hook)
 
 **Visual:** Isaac's custom shader projected full-screen — a shifting, murky brown blob-space. It runs silently as people settle.
 
@@ -246,6 +246,6 @@ Timed to break the working rhythm and refuel the loop.
 - [ ] Locate exhibit-design "deaf mutes" quote + citation
 - [x] Design the Chair Game dice randomization tables (base d6 tables + 36-entry d66 wildcard drafted; Isaac reviewing for swaps)
 - [ ] Isaac's review pass on the wildcard table entries
-- [x] Shader prototype for opener (built — the "Brown Room" WebGL shader, final dark brown-purple palette)
+- [x] Shader prototype for opener (built — WebGL shader, final dark brown-purple palette)
 - [x] Worksheets + handout design (Chair Game card, Sheet 1, Sheet 2, bookshelf handout — HTML sources + print PDFs)
 - [ ] GitHub repo setup (local repo staged; remote creation pending GitHub access)

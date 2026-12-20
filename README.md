@@ -16,7 +16,7 @@ Design without visual imagination: replace the picture in your head with a proce
 | `deck/` | The slides as PDF and PowerPoint (`Make_Things_That_Dont_Exist.pdf` / `.pptx`), plus the media used in them |
 | `worksheets/` | Print-ready PDFs: Chair Game dice card, Sheet 1 (Frame & Inventory), Sheet 2 (The Loop), the two-page Take-Home Handout, and `Print_Bundle.pdf` with all of them in one file |
 | `curriculum/` | The full run-of-show: agenda, talking beats, worksheet specs, dice tables, contingencies |
-| `brown-room/` | `index.html` is the live WebGL shader from the opener — open it in any browser, click or press F for fullscreen. `brownroom.mp4` is a 20-second seamless loop of it for projectors and slides |
+| `shader/` | `index.html` is the live WebGL shader from the opener, showing what “picture a chair” looks like with aphantasia — open it in any browser, click or press F for fullscreen. `loop.mp4` is a 20-second seamless loop of it for projectors and slides |
 
 ## The method in one paragraph
 
