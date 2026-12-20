@@ -118,7 +118,7 @@ Participants return to the project they wrote at minute zero — before they kne
 Timed to break the working rhythm and refuel the loop.
 
 1. **Tools at your disposal:** "If all you have is a hammer, everything looks like a nail" — your sense of wrongness is trained by the range of tools, processes, and references you have at your disposal. Take things apart; dissect; build the tacit sense of how things *should* be.
-2. **Books (handout reading list):** *Making It* (Lefteri) — ~90 manufacturing processes with pros/cons; the single best "tools at your disposal" reference. *Human Dimension and Interior Space* (Panero & Zelnik) — anthropometrics for spatial design. [Third anthropometrics/interface title TBC.]
+2. **Books (handout reading list):** *Making It* (Lefteri) — 100+ manufacturing processes (current edition) with pros/cons; the single best "tools at your disposal" reference. *Human Dimension and Interior Space* (Panero & Zelnik) — anthropometrics for spatial design. [Third anthropometrics/interface title TBC.]
 3. **Equitable design caveat:** these references are good but old, and mostly measured a narrow demographic (white men). [Optional: exhibit-design quote once located.] A constraint discovered from biased data silently answers "who is it for?" wrong.
 4. **AI sidebar:** skill multiplier vs. intent outsourcing. *Good prompt:* "Give me a primer on process X and the pros/cons vs process Y" — grows your knowledge so **you** lock the constraint. *Bad prompt:* "I'm working on X, how should it be manufactured?" — the AI locks constraints you never see. (Optional trimmed hackathon anecdote: identical robot-dog/Oculus pitches — convergent, bland, brittle under scrutiny. Identical outsourced constraints in, identical designs out.)
 
