@@ -13,7 +13,7 @@ Design without visual imagination: replace the picture in your head with a proce
 
 | Folder | Contents |
 |---|---|
-| `deck/` | The slides as PDF and PowerPoint (`Make_Things_That_Dont_Exist.pdf` / `.pptx`), plus the media used in them |
+| `deck/` | The slides as PDF and PowerPoint (`Make_Things_That_Dont_Exist.pdf` / `.pptx`), plus the media used in them. The exports show videos as still frames: the constraint animation is `deck/media/constraints.mp4` and the opening shader is `shader/loop.mp4`. The PowerPoint uses Noto Sans SC for the Chinese text; install it (free from Google Fonts) if it shows in a substitute font. |
 | `worksheets/` | Print-ready PDFs: Chair Game dice card, Sheet 1 (Your shame project), Sheet 2 (Your turn: lock & sketch), the two-page Take-Home Handout, and `Print_Bundle.pdf` with all of them in one file |
 | `curriculum/` | The full run-of-show: agenda, talking beats, worksheet specs, dice tables, contingencies |
 | `shader/` | `index.html` is the live WebGL shader from the opener, showing what “picture a chair” looks like with aphantasia — open it in any browser, click or press F for fullscreen. `loop.mp4` is a 20-second seamless loop of it for projectors and slides |
