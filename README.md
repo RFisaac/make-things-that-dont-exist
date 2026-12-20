@@ -38,4 +38,4 @@ The full bookshelf, grouped by the kind of tool each book gives you, is on page 
 
 ## License
 
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): teach it, adapt it, credit it, don't sell it.
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): teach it, adapt it, credit it, don't sell it. Third-party images, such as the Herman Miller and Knoll chair photos in the deck, belong to their owners and aren't covered; see `LICENSE.md`.
