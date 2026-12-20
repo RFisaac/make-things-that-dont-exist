@@ -16,7 +16,7 @@ By the end, participants will be able to:
 
 1. Explain why too much choice blocks starting, and how constraints dissolve choice paralysis.
 2. Distinguish *chosen* constraints from *discovered* constraints — and invent the former when reality supplies too few.
-3. Run the core loop on their own project: sketch → interrogate their own ideas → find what they like and what feels wrong → write the rule into the constraint list — including the divergent variant: sprint 3–5 drastically different concepts and compare to surface hidden constraints.
+3. Run the core loop on their own project: sketch → interrogate their own ideas → find what they like and what feels wrong → write the rule into the constraint list — including the divergent variant: sketch 3–5 wildly different, unconstrained versions, then pull rules out of the favorite (rules to keep) and the “absolutely not” (rules to ban).
 4. Leave with their own deliverable: a "good-enough" constraint list plus thumbnail sketches for a real project of their choosing — a plan they can start building from after the Faire.
 
 ## Design principles (why the session is shaped this way)
@@ -76,7 +76,8 @@ Written at the top of Sheet 1 (the "ghost strip"). No one explains why they're w
    - *Discovered* — reality hands them to you, often with bounds. **CNC example:** smallest bit stiff enough in this material = lower bound; largest bit the machine can drive = upper bound. Infinite choices become a range.
    - Caveat (flagged, expanded later): discovered constraints are only as trustworthy as their source.
 4. **The loop:** sketch cheap thumbnails → interrogate your own ideas → find what you like and what feels *wrong* (a rule you broke, or one you haven't found yet) → write the rule → sketch again. Repeat until the object "designs itself."
-   - **Divergent variant:** when stuck on one concept, sprint 3–5 drastically different (plausible) concepts, then compare. Relative right/wrong feelings expose core aspects and hidden nuance faster than iterating a single concept. Isaac's confession makes this relatable: "I don't do this as often as I should — I beat dead horses when I should pivot sooner."
+   - **Divergent variant:** when constraints won't lock, sketch 3–5 wildly different, unconstrained versions (materials, themes, styles). One or two will stand out; one will get an immediate “absolutely not.” The point is not to pick the winner and build it. Break both down: why is the favorite the favorite (rules to keep)? What exactly makes the bad one wrong: proportions, the material, comfort (rules to ban)? The bad one can still have good parts, so find the specific piece that breaks it, not just “design bad.” Relative right/wrong feelings expose core aspects and hidden nuance faster than iterating a single concept.
+   - **Wrong is a knob:** it's the same instinct as noticing uncanny AI hands. Wrongness isn't bad in itself: designers use it on purpose (hard-to-grab, punishing when misused, haunted-house actors placed to steer you back onto the path). It's only bad when it's unintentional. Isaac's confession makes this relatable: "I don't do this as often as I should — I beat dead horses when I should pivot sooner."
 5. **The promise:** "Your deliverable today is not a drawing. It's a good-enough constraint list plus thumbnails — which, by the way, is exactly what a plan is."
 
 ### 0:25–0:40 — Warm-up: The Chair Game
@@ -107,9 +108,9 @@ Participants return to the project they wrote at minute zero — before they kne
 
 ### 0:50–1:18 — Your turn: lock & sketch
 
-- **0:50–1:00 — Divergent sprint.** Before iterating anything, participants sketch 3–5 drastically different concepts for their project (Sheet 2's top thumbnail row). Dice are allowed to force divergence (e.g., roll to assign a material or scale per concept).
-- **1:00–1:10 — Compare & dissect.** "Which feel right? Which feel wrong? WHY?" Each reason extracted becomes a new constraint on the list. This is where hidden nuance surfaces.
-- **1:10–1:18 — Iterate.** Continue the loop on the surviving concept(s).
+- **0:50–1:00 — Divergent sprint.** Before iterating anything, participants sketch 3–5 wildly different, unconstrained versions of their project (Sheet 2's top thumbnail row). Dice are allowed to force divergence (e.g., roll to assign a material or scale per concept).
+- **1:00–1:10 — Compare & dissect.** "Which is your favorite, and why? Which is an 'absolutely not', and what exactly breaks it?" Each answer becomes a rule to keep or ban on the constraint list. This is where hidden nuance surfaces.
+- **1:10–1:18 — Iterate.** Sketch again with the new rules.
 - Checkpoints announced at 1:00 ("you should have ≥5 constraints locked AND your divergent row filled") and 1:10 ("at least one 'wrongness' written down as a new constraint").
 - Facilitator (+helper) circulate, asking people: "What's wrong with it? Why? Is that a rule you can write down?"
 
