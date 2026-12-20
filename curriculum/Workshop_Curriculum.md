@@ -35,7 +35,7 @@ By the end, participants will be able to:
 | 0:04–0:12 | Aphantasia hook | Talk + projected shader |
 | 0:12–0:25 | The Method | Talk + chair demo |
 | 0:25–0:40 | Warm-up: The Chair Game | Exercise + small groups |
-| 0:40–0:50 | Frame & Inventory: Revisit Your Ghost | Individual worksheet (Sheet 1) |
+| 0:40–0:50 | Revisit your shame project | Individual worksheet (Sheet 1) |
 | 0:50–1:18 | Your turn: lock & sketch | Individual work, coaching |
 | 1:18–1:32 | Interlude: Tools, Resources & Skills | Talk (books, equitable design, AI) |
 | 1:32–1:49 | Distill, then share | Individual work, coaching |
@@ -89,7 +89,7 @@ The method, proven live on a shared, low-stakes object before anyone touches the
 
 **Why it works:** a controlled experiment. Randomized constraints create instant diversity; group comparison warms up the sense of wrongness before personal projects begin; dice make "inventing constraints" feel playful rather than arbitrary.
 
-### 0:40–0:50 — Frame & Inventory: Revisit Your Ghost (Worksheet Sheet 1)
+### 0:40–0:50 — Revisit your shame project (Worksheet Sheet 1)
 
 Participants return to the project they wrote at minute zero — before they knew what the method was. Now they interrogate it. Sheet 1 prompts, in order:
 
@@ -138,7 +138,7 @@ Timed to break the working rhythm and refuel the loop.
 ### 1:57–2:00 — 100 Keys (close)
 
 - "You can design 100 keys. They're all fine, functional keys. But only one opens the lock. Your constraint list is how you find that one."
-- **Next action:** everyone writes down the single first physical step (buy material, measure a space, disassemble something) on their Sheet 2 before leaving.
+- **Next action:** everyone writes down one constraint that helps find the shape of their shame project, in the "Before you leave" box on Sheet 2.
 - Point to the handout: method summary, reading list, AI prompting guide. Badge awards (3D Modeling / MCU Programming per Alpha Camp).
 
 ---
@@ -209,14 +209,14 @@ Timed to break the working rhythm and refuel the loop.
 - 65 Repurposed: start from an existing object that fits your rolled constraints (e.g. plastic + injection-molded + mass-produced = upside-down 5-gallon bucket)
 - 66 Sci-fi
 
-**Sheet 1 — Frame & Inventory (A4, bilingual EN/中文):**
+**Sheet 1 — Your shame project (A4, bilingual EN/中文):**
 - Top: the "ghost strip" — the minute-zero project statement, written during the cold open before any method is taught.
 - Below: project name, the one-word category.
 - Purpose (1 line), User (1 line — "a specific person, not everyone").
 - Hard-constraint inventory: 4 boxes (Materials I have / Tools I have / Skills I have / Already-fixed requirements).
 - Margin box: "Stuck?" protocol (hard constraint → adjacent choice → invent or roll).
 
-**Sheet 2 — The Loop (A3 or A4 landscape):**
+**Sheet 2 — Your turn: lock & sketch (A3 or A4 landscape):**
 - Left: numbered constraint list, each tagged C/D, generous lines (target 10–15).
 - Right: thumbnail grid (6 boxes, small enough to force cheapness). Top row is reserved for the divergent sprint (3–5 drastically different concepts); bottom row for iteration/refinement.
 - Footer: "Could a stranger build it from this list?" checkbox + first-next-action line.

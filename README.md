@@ -14,7 +14,7 @@ Design without visual imagination: replace the picture in your head with a proce
 | Folder | Contents |
 |---|---|
 | `deck/` | The slides as PDF and PowerPoint (`Make_Things_That_Dont_Exist.pdf` / `.pptx`), plus the media used in them |
-| `worksheets/` | Print-ready PDFs: Chair Game dice card, Sheet 1 (Frame & Inventory), Sheet 2 (The Loop), the two-page Take-Home Handout, and `Print_Bundle.pdf` with all of them in one file |
+| `worksheets/` | Print-ready PDFs: Chair Game dice card, Sheet 1 (Your shame project), Sheet 2 (Your turn: lock & sketch), the two-page Take-Home Handout, and `Print_Bundle.pdf` with all of them in one file |
 | `curriculum/` | The full run-of-show: agenda, talking beats, worksheet specs, dice tables, contingencies |
 | `shader/` | `index.html` is the live WebGL shader from the opener, showing what “picture a chair” looks like with aphantasia — open it in any browser, click or press F for fullscreen. `loop.mp4` is a 20-second seamless loop of it for projectors and slides |
 
@@ -24,7 +24,7 @@ Too much choice is paralysis, so lock constraints. Some you **choose** ("it's a 
 
 ## Running it yourself
 
-1. Print `worksheets/Print_Bundle.pdf`, one per participant plus spares (Sheet 2 is landscape, rotated in the bundle).
+1. Print `worksheets/Print_Bundle.pdf`, one per participant plus spares (Sheet 2 is a landscape page; print with “fit to page” on).
 2. Bring dice (2 × d6 per table), pens, and a photo of one specific chair.
 3. Follow `curriculum/Workshop_Curriculum.md`. It runs 2 hours for about 20 people.
 
