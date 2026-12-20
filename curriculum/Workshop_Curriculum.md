@@ -36,9 +36,9 @@ By the end, participants will be able to:
 | 0:12–0:25 | The Method | Talk + chair demo |
 | 0:25–0:40 | Warm-up: The Chair Game | Exercise + small groups |
 | 0:40–0:50 | Frame & Inventory: Revisit Your Ghost | Individual worksheet (Sheet 1) |
-| 0:50–1:18 | Loop 1: Lock & Sketch | Individual work, coaching |
+| 0:50–1:18 | Your turn: lock & sketch | Individual work, coaching |
 | 1:18–1:32 | Interlude: Tools, Resources & Skills | Talk (books, equitable design, AI) |
-| 1:32–1:49 | Loop 2: Distill | Individual work, coaching |
+| 1:32–1:49 | Distill, then share | Individual work, coaching |
 | 1:49–1:57 | Share-out | Group critique |
 | 1:57–2:00 | 100 Keys (close) | Talk + next action |
 
@@ -105,7 +105,7 @@ Participants return to the project they wrote at minute zero — before they kne
 - Find an adjacent choice that your hard constraints have already narrowed. Lock that.
 - Still stuck? Invent one — or roll a die and let it decide. (Dice provided.)
 
-### 0:50–1:18 — Loop 1: Lock & Sketch
+### 0:50–1:18 — Your turn: lock & sketch
 
 - **0:50–1:00 — Divergent sprint.** Before iterating anything, participants sketch 3–5 drastically different concepts for their project (Sheet 2's top thumbnail row). Dice are allowed to force divergence (e.g., roll to assign a material or scale per concept).
 - **1:00–1:10 — Compare & dissect.** "Which feel right? Which feel wrong? WHY?" Each reason extracted becomes a new constraint on the list. This is where hidden nuance surfaces.
@@ -122,7 +122,7 @@ Timed to break the working rhythm and refuel the loop.
 3. **Equitable design caveat:** these references are good but old, and mostly measured a narrow demographic (white men). [Optional: exhibit-design quote once located.] A constraint discovered from biased data silently answers "who is it for?" wrong.
 4. **AI sidebar:** skill multiplier vs. intent outsourcing. *Good prompt:* "Give me a primer on process X and the pros/cons vs process Y" — grows your knowledge so **you** lock the constraint. *Bad prompt:* "I'm working on X, how should it be manufactured?" — the AI locks constraints you never see. (Optional trimmed hackathon anecdote: identical robot-dog/Oculus pitches — convergent, bland, brittle under scrutiny. Identical outsourced constraints in, identical designs out.)
 
-### 1:32–1:49 — Loop 2: Distill
+### 1:32–1:49 — Distill, then share
 
 - Apply the interlude: participants add research-informed constraints (e.g., realistic dimensions from human factors, process-aware feature bounds).
 - Checkpoint at 1:41: "read your list aloud to yourself — could someone else build your thing from this list + sketches? If not, what's missing?"
@@ -237,7 +237,7 @@ Timed to break the working rhythm and refuel the loop.
 
 - **No helper:** drop checkpoints from two to one; share-out cut to 2–3 presenters; lean on the printed "Stuck?" protocol.
 - **Running long:** compress the Interlude to 8 min (books on handout anyway; keep AI prompt pair verbal).
-- **Running short:** extend Loop 2; add a second share-out round.
+- **Running short:** extend the distill session; add a second share-out round.
 - **Participants without a project idea:** backup list of starter prompts (a lamp for a specific desk, a butter knife redesign, a robot for a specific chore).
 
 ## Open items
