@@ -14,7 +14,7 @@ Design without visual imagination: replace the picture in your head with a proce
 | Folder | Contents |
 |---|---|
 | `deck/` | The slides as PDF and PowerPoint (`Make_Things_That_Dont_Exist.pdf` / `.pptx`), plus the media used in them. The exports show videos as still frames: the constraint animation is `deck/media/constraints.mp4` and the opening shader is `shader/loop.mp4`. The PowerPoint uses Noto Sans SC for the Chinese text; install it (free from Google Fonts) if it shows in a substitute font. |
-| `worksheets/` | Print-ready PDFs: Chair Game dice card, Sheet 1 (Your shame project), Sheet 2 (Your turn: lock & sketch), the two-page Take-Home Handout, and `Print_Bundle.pdf` with all of them in one file |
+| `worksheets/` | Print-ready PDFs: Chair Game dice card, Sheet 1 (your shame project: start and revisit pages), Sheet 2 (a take-home lock & sketch worksheet), the two-page Take-Home Handout, and `Print_Bundle.pdf` with all of them in one file |
 | `curriculum/` | The full run-of-show: agenda, talking beats, worksheet specs, dice tables, contingencies |
 | `shader/` | `index.html` is the live WebGL shader from the opener, showing what “picture a chair” looks like with aphantasia — open it in any browser, click or press F for fullscreen. `loop.mp4` is a 20-second seamless loop of it for projectors and slides |
 
@@ -24,7 +24,7 @@ Too much choice is paralysis, so lock constraints. Some you **choose** ("it's a 
 
 ## Running it yourself
 
-1. Print `worksheets/Print_Bundle.pdf`, one per participant plus spares. Print double-sided, with “fit to page” on. Sheet 1 is two-sided: the front is the opening exercise plus space for notes and sketches, and the back is for revisiting the project later. Blank backs keep the other sheets on their own pieces of paper.
+1. Print `worksheets/Print_Bundle.pdf`, one per participant plus spares. Print double-sided, with “fit to page” on. It's one packet in the order the workshop uses it: your shame project (start here), the Chair Game, the method reference, the bookshelf, revisiting your shame project, and the lock & sketch take-home worksheet.
 2. Bring dice (2 × d6 per table), pens, and a photo of one specific chair.
 3. Follow `curriculum/Workshop_Curriculum.md`. It runs 2 hours for about 20 people.
 
