@@ -111,7 +111,7 @@ Participants return to the project they wrote at minute zero — before they kne
 - **1:00–1:10 — Compare & dissect.** "Which feel right? Which feel wrong? WHY?" Each reason extracted becomes a new constraint on the list. This is where hidden nuance surfaces.
 - **1:10–1:18 — Iterate.** Continue the loop on the surviving concept(s).
 - Checkpoints announced at 1:00 ("you should have ≥5 constraints locked AND your divergent row filled") and 1:10 ("at least one 'wrongness' written down as a new constraint").
-- Facilitator (+helper) circulate, pulling strings with people: "What's wrong with it? Why? Is that a rule you can write down?"
+- Facilitator (+helper) circulate, asking people: "What's wrong with it? Why? Is that a rule you can write down?"
 
 ### 1:18–1:32 — Interlude: Tools, Resources & Skills (talk)
 
