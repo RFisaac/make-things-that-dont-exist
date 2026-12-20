@@ -24,7 +24,7 @@ Too much choice is paralysis, so lock constraints. Some you **choose** ("it's a 
 
 ## Running it yourself
 
-1. Print `worksheets/Print_Bundle.pdf`, one per participant plus spares. Print double-sided, with “fit to page” on. It's one packet in the order the workshop uses it: your shame project (start here), the Chair Game, the method reference, the bookshelf, revisiting your shame project, and the lock & sketch take-home worksheet.
+1. Print `worksheets/Print_Bundle.pdf`, one per participant plus spares. Print double-sided, with “fit to page” on. It's one packet in the order the workshop uses it: Sheet 1 (your shame project on the front, revisiting it on the back, which people skip until later), the Chair Game, the method reference with the bookshelf on its back, and the lock & sketch take-home worksheet. Blank backs keep each sheet on its own piece of paper.
 2. Bring dice (2 × d6 per table), pens, and a photo of one specific chair.
 3. Follow `curriculum/Workshop_Curriculum.md`. It runs 2 hours for about 20 people.
 
