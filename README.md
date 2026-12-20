@@ -24,7 +24,7 @@ Too much choice is paralysis, so lock constraints. Some you **choose** ("it's a 
 
 ## Running it yourself
 
-1. Print `worksheets/Print_Bundle.pdf`, one per participant plus spares double-sided, with “fit to page” on. Sheet 1 is two-sided: the front is the opening exercise plus space for notes and sketches, and the back is for revisiting the project later. Blank backs keep the other sheets on their own pieces of paper.
+1. Print `worksheets/Print_Bundle.pdf`, one per participant plus spares. Print double-sided, with “fit to page” on. Sheet 1 is two-sided: the front is the opening exercise plus space for notes and sketches, and the back is for revisiting the project later. Blank backs keep the other sheets on their own pieces of paper.
 2. Bring dice (2 × d6 per table), pens, and a photo of one specific chair.
 3. Follow `curriculum/Workshop_Curriculum.md`. It runs 2 hours for about 20 people.
 
