@@ -16,7 +16,7 @@ By the end, participants will be able to:
 
 1. Explain why too much choice blocks starting, and how constraints dissolve choice paralysis.
 2. Distinguish *chosen* constraints from *discovered* constraints — and invent the former when reality supplies too few.
-3. Run the core loop on their own project: sketch → sense "wrongness" → pull the string → extract the missing rule → add it to the constraint list — including the divergent variant: sprint 3–5 drastically different concepts and compare to surface hidden constraints.
+3. Run the core loop on their own project: sketch → interrogate their own ideas → find what they like and what feels wrong → write the rule into the constraint list — including the divergent variant: sprint 3–5 drastically different concepts and compare to surface hidden constraints.
 4. Leave with their own deliverable: a "good-enough" constraint list plus thumbnail sketches for a real project of their choosing — a plan they can start building from after the Faire.
 
 ## Design principles (why the session is shaped this way)
@@ -75,7 +75,7 @@ Written at the top of Sheet 1 (the "ghost strip"). No one explains why they're w
    - *Chosen* — arbitrary decisions that collapse possibility space ("it's a chair, not a couch").
    - *Discovered* — reality hands them to you, often with bounds. **CNC example:** smallest bit stiff enough in this material = lower bound; largest bit the machine can drive = upper bound. Infinite choices become a range.
    - Caveat (flagged, expanded later): discovered constraints are only as trustworthy as their source.
-4. **The loop:** sketch cheap thumbnails → something looks *wrong* → pull the string → the wrongness is either a violated constraint or a missing one → write it down → sketch again. Repeat until the object "designs itself."
+4. **The loop:** sketch cheap thumbnails → interrogate your own ideas → find what you like and what feels *wrong* (a rule you broke, or one you haven't found yet) → write the rule → sketch again. Repeat until the object "designs itself."
    - **Divergent variant:** when stuck on one concept, sprint 3–5 drastically different (plausible) concepts, then compare. Relative right/wrong feelings expose core aspects and hidden nuance faster than iterating a single concept. Isaac's confession makes this relatable: "I don't do this as often as I should — I beat dead horses when I should pivot sooner."
 5. **The promise:** "Your deliverable today is not a drawing. It's a good-enough constraint list plus thumbnails — which, by the way, is exactly what a plan is."
 

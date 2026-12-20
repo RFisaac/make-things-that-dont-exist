@@ -20,7 +20,7 @@ Design without visual imagination: replace the picture in your head with a proce
 
 ## The method in one paragraph
 
-Too much choice is paralysis, so lock constraints. Some you **choose** ("it's a chair, not a couch"). Some you **discover**: reality hands them to you with bounds (the smallest CNC bit stiff enough is your lower bound; the largest the spindle can drive is your upper). Sketch cheap thumbnails. When something *feels wrong*, pull the string: the wrongness is either a violated constraint or a missing one. Write it down. Sketch again. When stuck, sprint 3–5 drastically different concepts and compare. Your sense of wrongness is better at judging than at generating.
+Too much choice is paralysis, so lock constraints. Some you **choose** ("it's a chair, not a couch"). Some you **discover**: reality hands them to you with bounds (the smallest CNC bit stiff enough is your lower bound; the largest the spindle can drive is your upper). Sketch cheap thumbnails. Interrogate your own ideas: find what you like and what *feels wrong*. Wrong means a rule you broke, or one you haven't found yet. Write it down. Sketch again. When stuck, sprint 3–5 drastically different concepts and compare. Your sense of wrongness is better at judging than at generating.
 
 ## Running it yourself
 
